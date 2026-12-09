@@ -1,3 +1,5 @@
+> ⚠️ Experimental: an Arcade Labs project, not production-supported.
+
 # Arcade for Hermes
 
 Start a company of Hermes agents that works in real tools: any kind of company, any Arcade tool, or your own custom MCP servers, with every action governed.
